@@ -8,10 +8,14 @@ $ secretcli status
 $ secretcli keys add <key-name>
 
 # アドレス確認
+$ secretcli keys list
 $ secretcii keys show <key-name>
 
 # アドレスの残高等確認
 $ secretcli query account <address>
+
+# 送金
+$ secretcli 
 
 # コントラクトの一覧取得
 $ secretcli query compute list-code
