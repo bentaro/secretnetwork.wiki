@@ -7,6 +7,9 @@ $ secretcli status
 # アドレス作成
 $ secretcli keys add <key-name>
 
+# アドレス確認
+$ secretcii keys show <key-name>
+
 # アドレスの残高等確認
 $ secretcli query account <address>
 
