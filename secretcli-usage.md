@@ -15,7 +15,7 @@ $ secretcii keys show <key-name>
 $ secretcli query account <address>
 
 # 送金
-$ secretcli 
+$ secretcli tx send <key-name> <dist-address> <amount> --memo <tx-memo> --chain-id=<chain-id>
 
 # コントラクトの一覧取得
 $ secretcli query compute list-code
