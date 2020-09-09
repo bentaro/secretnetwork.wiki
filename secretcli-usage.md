@@ -33,4 +33,6 @@ $ secretcli tx compute execute <contract-address> "{\"cast_vote\": {\"poll_id\":
 $ secretcli tx compute execute <contract-address> "{\"end_poll\": {\"poll_id\": 1}}" --from <key-name>
 ```
 
-## [ソースコード]()の歩き方
+## [ソースコード](https://github.com/enigmampc/SecretNetwork)の歩き方
+secretcli のメインは[ここ](https://github.com/enigmampc/SecretNetwork/blob/master/cmd/secretcli/main.go)．  
+いろいろインポートされてるのでインポート先を見るの大事，[ここ](https://github.com/enigmampc/SecretNetwork/blob/master/x/compute/client/cli/tx.go)とか．
