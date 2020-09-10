@@ -21,7 +21,7 @@ $ secretcli tx send <key-name> <dist-address> <amount> --memo <tx-memo> --chain-
 $ secretcli query compute list-code
 
 # コントラクトの情報取得
-$ secretcli query compute list-contract-by-code 25
+$ secretcli query compute list-contract-by-code <code-id>
 
 # コントラクトのデプロイ
 $ secretcli tx compute store contract.wasm --from <key-name> -y --gas 10000000 --gas-prices=1.0uscrt
