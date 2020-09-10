@@ -29,6 +29,9 @@ $ secretcli tx compute store contract.wasm --from <key-name> -y --gas 10000000 -
 # インスタンス生成
 $ secretcli tx compute instantiate <code-id> "{\"denom\": \"uscrt\"}" --from <key-name> --label "<label-string>" -y
 
+# トランザクション情報の表示
+$ secretcli query tx <tx-hash>
+
 # クエリ (query の呼び出し)
 $ secretcli query compute query <contract-address> "{\"config\": {}}"
 $ secretcli query compute query <contract-address> "{\"poll\": {\"poll_id\": 1}}"
